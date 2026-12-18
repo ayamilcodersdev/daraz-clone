@@ -23,6 +23,12 @@ A modern browser; no server or package setup is required for a static preview.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`index.html`](index.html) | Storefront markup |
+| [`css/`](css/) | Stylesheets |
+| [`image/`](image/) | Local image assets |
+
 The storefront structure is in `index.html`; style changes go in `css/`, and bundled visuals live in `image/`.
 
 ## Troubleshooting
